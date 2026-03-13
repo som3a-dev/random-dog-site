@@ -29,7 +29,6 @@ async function getRandomDogImg()
         let imgUrl = data["message"];
         if (!imgUrl) {
             throw new Error("Invalid json format");
-            return;
         }
 
         if (!dogImg || !dogImg instanceof HTMLImageElement) {
